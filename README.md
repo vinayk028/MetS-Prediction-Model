@@ -86,7 +86,7 @@ python -m unittest discover tests
 | `tests/` | Tests |
 | `docs/` | Design, results and web app integration |
 | `examples/` | An example patient |
-| `notebooks/` | The original notebook, kept for reference |
-| `src/Bayesian_Model/` | The original model, still used by the web app until it moves to this one |
+
+The original notebook and model were removed once the web app moved to this model. They remain in the git history, at commit `0101a97`.
 
 This is a screening aid. It does not replace a doctor's diagnosis.
