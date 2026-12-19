@@ -1,0 +1,281 @@
+{
+  "learned_cutoffs": {
+    "waist_men": 90.0,
+    "waist_women": 85.0,
+    "systolic": 130.0,
+    "diastolic": 85.0,
+    "glucose": 6.1,
+    "triglycerides": 1.7,
+    "hdl": 1.04
+  },
+  "winner": "genetic",
+  "comparisons": [
+    {
+      "new": "genetic",
+      "current": "no feature links",
+      "gain": 0.00146,
+      "low": 8e-05,
+      "high": 0.00283,
+      "replaces": true
+    },
+    {
+      "new": "greedy",
+      "current": "genetic",
+      "gain": -1e-05,
+      "low": -2e-05,
+      "high": 1e-05,
+      "replaces": false
+    },
+    {
+      "new": "tree_augmented",
+      "current": "genetic",
+      "gain": -0.00098,
+      "low": -0.00254,
+      "high": 0.00058,
+      "replaces": false
+    }
+  ],
+  "search_score": {
+    "no feature links": 0.9645509248502222,
+    "tree_augmented": 0.9643808548018415,
+    "greedy": 0.9660217566355768,
+    "genetic": 0.9660217566355768
+  },
+  "fresh_fold_score": {
+    "no feature links": 0.9645096758757824,
+    "tree_augmented": 0.9645025000377739,
+    "greedy": 0.9657590349619136,
+    "genetic": 0.9657590349619136
+  },
+  "networks": {
+    "no feature links": {
+      "Waist circumference(cm)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Systolic blood pressure(mmHg)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Diastolic blood pressure(mmHg)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Age(years)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Gender(0=male, 1=female)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Previous fatty liver (0=no, 1=yes)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Previous hypertension(0=no, 1=yes)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Previous diabetes(0=no, 1=yes)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Uric acid(umol/L)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Glutamyl transpeptidase(U/L)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ]
+    },
+    "tree_augmented": {
+      "Waist circumference(cm)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Systolic blood pressure(mmHg)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Waist circumference(cm)"
+      ],
+      "Diastolic blood pressure(mmHg)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Systolic blood pressure(mmHg)"
+      ],
+      "Age(years)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Systolic blood pressure(mmHg)"
+      ],
+      "Gender(0=male, 1=female)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Waist circumference(cm)"
+      ],
+      "Previous fatty liver (0=no, 1=yes)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Waist circumference(cm)"
+      ],
+      "Previous hypertension(0=no, 1=yes)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Systolic blood pressure(mmHg)"
+      ],
+      "Previous diabetes(0=no, 1=yes)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Age(years)"
+      ],
+      "Uric acid(umol/L)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Gender(0=male, 1=female)"
+      ],
+      "Glutamyl transpeptidase(U/L)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Waist circumference(cm)"
+      ]
+    },
+    "greedy": {
+      "Waist circumference(cm)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Systolic blood pressure(mmHg)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Diastolic blood pressure(mmHg)"
+      ],
+      "Diastolic blood pressure(mmHg)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Age(years)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Previous hypertension(0=no, 1=yes)"
+      ],
+      "Gender(0=male, 1=female)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Uric acid(umol/L)"
+      ],
+      "Previous fatty liver (0=no, 1=yes)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Systolic blood pressure(mmHg)"
+      ],
+      "Previous hypertension(0=no, 1=yes)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Systolic blood pressure(mmHg)"
+      ],
+      "Previous diabetes(0=no, 1=yes)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Uric acid(umol/L)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Glutamyl transpeptidase(U/L)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Gender(0=male, 1=female)"
+      ]
+    },
+    "genetic": {
+      "Waist circumference(cm)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Systolic blood pressure(mmHg)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Previous fatty liver (0=no, 1=yes)"
+      ],
+      "Diastolic blood pressure(mmHg)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Systolic blood pressure(mmHg)"
+      ],
+      "Age(years)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Previous hypertension(0=no, 1=yes)"
+      ],
+      "Gender(0=male, 1=female)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Previous fatty liver (0=no, 1=yes)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Previous hypertension(0=no, 1=yes)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Systolic blood pressure(mmHg)"
+      ],
+      "Previous diabetes(0=no, 1=yes)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL"
+      ],
+      "Uric acid(umol/L)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Gender(0=male, 1=female)"
+      ],
+      "Glutamyl transpeptidase(U/L)": [
+        "Criterion: high glucose",
+        "Criterion: high triglycerides",
+        "Criterion: low HDL",
+        "Gender(0=male, 1=female)"
+      ]
+    }
+  }
+}

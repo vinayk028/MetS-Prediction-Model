@@ -1,0 +1,17 @@
+labs,uric acid + GGT,model,accuracy,precision,recall,f1,roc_auc,avg_precision,brier,flagged,settled,calibration_error
+no labs,True,0.5 cutoff,0.9083,0.703,0.6542,0.6777,0.9422,0.7469,0.0651,0.1372,0.0157,0.011
+no labs,True,higher-risk cutoff,0.846,0.4881,0.9029,0.6336,0.9422,0.7469,0.0651,0.2728,0.0157,0.011
+no labs,False,0.5 cutoff,0.8998,0.6947,0.5719,0.6274,0.9363,0.7058,0.0684,0.1214,0.0157,0.0103
+no labs,False,higher-risk cutoff,0.8448,0.4857,0.8969,0.6301,0.9363,0.7058,0.0684,0.2723,0.0157,0.0103
+glucose only,True,0.5 cutoff,0.9135,0.721,0.6742,0.6968,0.9519,0.7914,0.0597,0.1379,0.5292,0.0081
+glucose only,True,higher-risk cutoff,0.8532,0.5012,0.9177,0.6483,0.9519,0.7914,0.0597,0.27,0.5292,0.0081
+glucose only,False,0.5 cutoff,0.9071,0.715,0.6153,0.6614,0.9472,0.7604,0.0626,0.1269,0.5292,0.0096
+glucose only,False,higher-risk cutoff,0.848,0.4916,0.9168,0.64,0.9472,0.7604,0.0626,0.2749,0.5292,0.0096
+triglycerides + HDL,True,0.5 cutoff,0.9868,1.0,0.9107,0.9533,0.9943,0.9781,0.0119,0.1343,0.8251,0.0004
+triglycerides + HDL,True,higher-risk cutoff,0.9761,0.9115,0.9281,0.9197,0.9943,0.9781,0.0119,0.1501,0.8251,0.0004
+triglycerides + HDL,False,0.5 cutoff,0.9868,1.0,0.9107,0.9533,0.9937,0.9759,0.0121,0.1343,0.8251,0.0011
+triglycerides + HDL,False,higher-risk cutoff,0.978,0.9307,0.9194,0.925,0.9937,0.9759,0.0121,0.1456,0.8251,0.0011
+all labs,True,0.5 cutoff,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.1474,1.0,0.0
+all labs,True,higher-risk cutoff,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.1474,1.0,0.0
+all labs,False,0.5 cutoff,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.1474,1.0,0.0
+all labs,False,higher-risk cutoff,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.1474,1.0,0.0
