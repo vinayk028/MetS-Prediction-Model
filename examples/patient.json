@@ -1,0 +1,17 @@
+{
+  "gender": "male",
+  "age": 52,
+  "waist": 94,
+  "systolic": 138,
+  "diastolic": 88,
+  "hypertension": "no",
+  "diabetes": "no",
+  "fatty_liver": "yes",
+  "glucose": 5.4,
+  "triglycerides": null,
+  "hdl": null,
+  "uric_acid": null,
+  "ggt": null,
+  "lab_date": "2026-12-01",
+  "values_confirmed": true
+}

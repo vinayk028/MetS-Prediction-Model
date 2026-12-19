@@ -1,0 +1,9 @@
+model,inputs,cv_auc,accuracy,precision,recall,f1,roc_auc,avg_precision,brier,precision@90%recall
+naive_bayes,all inputs,0.924,0.8427,0.4807,0.8182,0.6056,0.921,0.6729,0.1229,0.4236
+naive_bayes,no blood tests,0.924,0.8644,0.527,0.7948,0.6338,0.9233,0.6539,0.1022,0.446
+tree_augmented,all inputs,0.9401,0.9024,0.6753,0.6519,0.6634,0.9389,0.7257,0.0689,0.4749
+tree_augmented,no blood tests,0.9401,0.9015,0.6649,0.6701,0.6675,0.9366,0.707,0.0683,0.4647
+hill_climb,all inputs,0.9327,0.896,0.6446,0.658,0.6512,0.9251,0.6767,0.0726,0.4576
+hill_climb,no blood tests,0.9327,0.896,0.6446,0.658,0.6512,0.9251,0.677,0.0726,0.4576
+xgboost (reference),all inputs,,0.9074,0.71,0.6294,0.6673,0.943,0.7538,0.0648,0.4815
+xgboost (reference),no blood tests,,0.8556,0.5063,0.8701,0.6401,0.9328,0.6935,0.1059,0.4649

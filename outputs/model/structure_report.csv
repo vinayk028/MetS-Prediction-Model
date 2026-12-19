@@ -1,0 +1,21 @@
+labs,model,links,accuracy,precision,recall,f1,roc_auc,avg_precision,brier
+no labs,no feature links,43.0,0.9015,0.6391,0.7636,0.6959,0.9423,0.7491,0.0845
+no labs,tree_augmented,52.0,0.9062,0.6919,0.6571,0.6741,0.9428,0.7533,0.0664
+no labs,greedy,49.0,0.9042,0.6512,0.755,0.6993,0.9437,0.757,0.0753
+no labs,genetic,49.0,0.9043,0.6515,0.7558,0.6998,0.9437,0.757,0.0754
+no labs,xgboost (reference),,0.9076,0.7011,0.6519,0.6756,0.9418,0.749,0.0654
+glucose only,no feature links,43.0,0.9094,0.6575,0.8061,0.7242,0.9543,0.8046,0.0762
+glucose only,tree_augmented,52.0,0.9155,0.7201,0.6996,0.7097,0.956,0.8155,0.0582
+glucose only,greedy,49.0,0.9135,0.6737,0.8026,0.7325,0.956,0.8117,0.067
+glucose only,genetic,49.0,0.9135,0.6737,0.8026,0.7325,0.956,0.8116,0.0671
+glucose only,xgboost (reference),,0.9176,0.7365,0.6874,0.7112,0.9558,0.8126,0.0568
+triglycerides + HDL,no feature links,43.0,0.959,0.8154,0.9333,0.8704,0.9931,0.974,0.031
+triglycerides + HDL,tree_augmented,52.0,0.9838,0.9804,0.9082,0.9429,0.9929,0.9733,0.0144
+triglycerides + HDL,greedy,49.0,0.9794,0.9445,0.9143,0.9292,0.9935,0.9752,0.0167
+triglycerides + HDL,genetic,49.0,0.9796,0.9454,0.9143,0.9296,0.9935,0.9752,0.0167
+triglycerides + HDL,xgboost (reference),,0.982,0.9792,0.897,0.9363,0.9926,0.9732,0.0153
+all labs,no feature links,43.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+all labs,tree_augmented,52.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+all labs,greedy,49.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+all labs,genetic,49.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0
+all labs,xgboost (reference),,0.9959,0.9895,0.9827,0.9861,0.9998,0.999,0.0031
