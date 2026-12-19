@@ -221,7 +221,7 @@ COPY PredictionModel/models ./PredictionModel/models
 ENV MODEL_REPO=/app/PredictionModel
 ```
 
-This keeps the dataset (8 MB) and the notebook out of the image. The code also runs on the image's Python 3.11.
+This keeps the dataset (8 MB) out of the image. The code also runs on the image's Python 3.11.
 
 **4. `docker-compose.yml`:** under `prediction-service`, replace the `MODEL_PATH` line with `MODEL_REPO: /app/PredictionModel`.
 
@@ -299,7 +299,7 @@ Give it `status`, so it does not describe a confirmed patient as "100% probabili
 5. Change the client (C), then the report (D) and chat (E).
 6. Run the checks in section 7.
 7. Merge and push the model to `main`, then update the `PredictionModel` submodule in the app. The app takes the model from GitHub `main`, so a deployed app needs this step.
-8. Once the deployed app uses the new model, delete `src/Bayesian_Model/` from this repository. Until then the old service still needs it.
+8. Once the deployed app uses the new model, delete `src/Bayesian_Model/` from this repository. **Done:** it was removed after the app moved to the new model. The original is still in commit `0101a97`, which the app's `main` branch pins until it takes the new model.
 
 ## 7. Checks before release
 
